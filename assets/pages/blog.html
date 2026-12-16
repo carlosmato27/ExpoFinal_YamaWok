@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- titulo de la página que aparecen en el navegador -->
+    <title>Blog</title>
+
+    <!-- Enlazar el HTML con la hoja de estilos externa CSS -->
+     <link rel="stylesheet" href="../css/styles.css">
+     <!-- Enlazar el HTML con el favicon -->
+      <link rel="shortcut icon" href="../img/isologo_yamawok.ico" type="image/x-icon">
+     
+      <!-- Enlazar HTML con fuentes externas de google fonts -->
+     <!-- Instrument Serif -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+     <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+     <!-- Inter Tight -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+     <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+     
+     <!-- Enlazar HTML con la libreria de icono de font-awesome -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body>
+    <!-- Seccion Barra superior -->
+    <section id="topbar" class="padding-xs">
+        <div class="container">
+            <div class="topbar-container">
+                <div class="topbar-contacts">
+                    <a target="_blank" href="tel:+593123456">
+                        <i class="fa-solid fa-phone"></i>
+                        (+51) 976-446-775
+                    </a>
+                    <a target="_blank" href="mailto:yamawok@gmail.com">
+                        <i class="fa-regular fa-envelope"></i>
+                        yamawok@gmail.com
+                    </a>
+                </div> <!-- fin de topbar-contacts -->
+
+                <div class="topbar-social">
+                    <a target="_blank" href="https://www.facebook.com/people/Yama-Wok/61571226088675/">
+                        <i class="fa-brands fa-facebook"></i>
+                    </a>
+
+                    <a target="_blank" href="https://www.instagram.com/yamawok/?hl=es">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    
+                </div> <!-- fin del top-bar social -->
+            </div> <!-- fin de topbar-container -->
+        </div> <!-- fin del container -->
+    </section> <!-- fin del topbar -->
+
+    <!-- Cabecera de la página -->
+    <header id="header" class="padding-xs sticky-top">
+        <div class="container">
+            <div class="nav-bar">
+                <div class="nav-logo">
+                    <a href="../../index.html">
+                        <img class="img-fluid" src="../img/logosinfondo.png" alt="">
+                    </a>
+                </div>
+
+                <!-- Botón hamburguesa -->
+                <div class="nav-menu-toggle">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+
+                <!-- Barra de menú -->
+                <nav class="nav-menu">
+                    <a class="nav-menu-link" href="../../index.html">Inicio</a>
+                    <a class="nav-menu-link" href="nosotros.html">Nosotros</a>
+                    <a class="nav-menu-link" href="menu.html">Menú</a>
+                    <a class="nav-menu-link nav-menu-link-active" href="blog.html">Blog</a>
+                    <a class="nav-menu-link" href="contacto.html">Contacto</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+    <!-- Contenido principal de la página -->
+    <main>
+        <!-- Titulo de incio de pagina interna -->
+         <section class="presentacion-interna padding-xm">
+            <div class="container-presentacion">          
+              <!-- subtitulo interno -->
+              <div class="subtitulo">
+                  <a href="../../index.html">Inicio</a> <span>&rarr;</span> <span>Blog</span>
+              </div>
+            
+              <!-- Título interno -->
+              <h1 class="titulo-seccion-interna">Cultura wok</h1>
+            
+              <!-- El Banner interno -->
+              <div class="banner-interno-box">
+                  <img src="../img/nubesbanner.avif" alt="" class="banner-interno-img">
+              </div>
+           </div>
+         </section>
+
+        <!-- Sobre nosotros -->
+         <section class="seccion-blog">
+              <div class="container-blog">
+                <div class="titulo-platos">
+                    <span>
+                        <i class="fa-solid fa-paintbrush"></i>  EL ARTE DEL SALTEADO
+                    </span>
+                    <h2>Historias detrás del wok</h2>
+                </div>
+        
+                 <!-- Artículo 1 -->
+                 <article class="tarjeta-blog">
+                     <img src="../img/cocinawok.jpg" alt="">
+                     <div>
+                         <span>Técnicas de Cocina</span>
+                         <h3>El arte del salteado: Cómo el Wok cambia el sabor</h3>
+                         <p>
+                             El secreto de nuestra cocina está en el "Wok Hei" o el aliento del wok, una técnica ancestral donde el fuego envuelve los ingredientes suspendidos en el aire. 
+                         </p>
+                         <p>
+                             Al saltear a temperaturas extremas, los azúcares naturales de las verduras se caramelizan al instante y los jugos de las carnes se sellan, logrando ese característico sabor ahumado y texturas crujientes que definen a Yama Wok. ¡Fuego vivo en cada plato!
+                         </p>
+                     </div>
+                 </article>
+
+                 <!-- Artículo 2 -->
+                 <article class="tarjeta-blog">
+                     <img src="../img/cocinanikkei.jpg" alt="">
+                     <div>
+                         <span>Cultura Gastronómica</span>
+                         <h3>Fusión Nikkei: La unión de dos mundos en tu mesa</h3>
+                         <p>
+                             La gastronomía Nikkei es mucho más que una tendencia; es el resultado histórico del encuentro entre la delicadeza de las técnicas japonesas y la vibrante intensidad de los ingredientes peruanos.
+                         </p>
+                         <p>
+                             En Yama Wok rendimos homenaje a esta herencia combinando el respeto por el corte del pescado fresco y la precisión oriental con la fuerza de nuestros ajíes locales, creando una verdadera fiesta de sabores que une el Pacífico con el corazón de Lima.
+                         </p>
+                     </div>
+                 </article>
+              </div>
+          </section>
+
+          <!-- Sección de Testimonios -->
+           <section id="testimonios" class="padding-xl container">
+            <div class="titulo-testimonio">
+                    <span>
+                      <i class="fa-solid fa-heart"></i> TESTIMONIOS
+                    </span>
+                    <h2>Lo que nuestros clientes dicen</h2>
+            </div>
+            <div class="conteiner-testimonio">
+                <div class="bloque-testimonio">
+                    <div class="tarjeta-opinion">
+                        <i class="fa-solid fa-quote-right"></i>
+                        <p>"La mejor barra tradicional de la ciudad. El pescado es fresquísimo y la atención impecable. Volveré sin duda."</p>
+                        <div class="estrellas">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                    </div>
+
+                    <div class="tarjeta-opinion">
+                        <i class="fa-solid fa-quote-right"></i>
+                        <p>"Una experiencia auténtica de principio a fin. El ambiente te transporta a Japón y los platos son una obra de arte."</p>
+                        <div class="estrellas">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="imagenes-testimonio">
+                    <img src="../img/imgtestimonio.jpg" alt="" class="img-alta">
+                    <img src="../img/testimonio2.jpg" alt="" class="img-baja">
+                </div>
+            </div>
+           </section>
+
+           <!-- Seccion de tabla de horario -->
+           <section id="horario">
+            <div class="tarjeta-horario">
+                <div class="icono-horario">
+                    <i class="fa-solid fa-utensils"></i>
+                </div>
+                <h2>Horario de atención</h2>
+                <p>Visítenos o programe su pedido con anticipación</p>
+
+                <!-- Tabla del horario -->
+                <table class="tabla-horario">
+                    <thead>
+                        <tr>
+                            <th>Días</th>
+                            <th>Horario</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Lunes a Sábado</td>
+                            <td>1:00 PM - 9:30 PM</td>
+                        </tr>
+                        <tr>
+                            <td>Domingos</td>
+                            <td>Cerrado</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+           </section>
+
+        <!-- Pie de pagina -->
+    <footer id="footer" class="padding-xs">
+        <div class="container">
+            <div class="footer-principal">
+                <div class="footer-marca">
+                    <div class="logo-footer">
+                        <a href="../../index.html">
+                          <img class="img-fluid" src="../img/logosinfondo.png" alt="">
+                        </a>
+                    </div>
+                    <div class="redes-footer">
+                         <a href="https://www.facebook.com/people/Yama-Wok/61571226088675/" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="https://www.tiktok.com/@yamawok" target="_blank"><i class="fa-brands fa-tiktok"></i></a>
+                        <a href="https://www.youtube.com/watch?v=X50KUF2at1w" target="_blank"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="https://www.whatsapp.com/?lang=es" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+                        <a href="https://www.instagram.com/yamawok/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://pe.linkedin.com/" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-info">
+                    <p class="footer-direccion">
+                        <i class="fa-solid fa-location-dot"></i> Bolívar 209, Cercado - Arequipa
+                    </p>
+                    <nav class="footer-nav">
+                        <a href="../../index.html">Inicio</a>
+                        <a href="nosotros.html">Nosotros</a>
+                        <a href="menu.html">Menú</a>
+                        <a href="contacto.html">Contacto</a>
+                    </nav>
+                </div>
+            </div>
+
+            <hr class="divisor-footer">
+            <div class="copyright">
+                &copy; 2026 Yama Wok - Todos los derechos reservados
+            </div>
+        </div>
+    </footer>
+
+    <!-- Boton scroll-up -->
+    <a class="scroll-up" href="#">
+        <i class="fa-solid fa-angle-up"></i>
+    </a>
+
+    <!-- Enlazar el HTML con el archivo de scripts javascript -->
+    <script src="../js/scripts.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,1313 @@
+/* Declarar variables CSS */
+:root {
+    /* Paleta de colores */
+    --color1: #8a2222; /* Color rojo oscuro */
+    --color2: #191919; /* Color del texto del top-bar y subtítulos */
+    --color3: #fffaee; /* Color crema primario */
+    --color4: #000000; /* Color negro */
+    --color5: #ffffff; /* Color blanco */
+    --color6: #636969; /* Color plomo de textos */
+    --color7cros: #f5efe0; /* Color crema ligeramente más oscuro */
+    --color8cafs: #dfd8c6; /* Color café suave */
+    --color9th: #ede5d0; 
+
+
+    /* Interlineados */
+    --espacing1: 1.5;
+    /* Tipografías */
+    /* Subtítulos */
+    --fuente1: "Instrument Serif", serif;
+    /* Parrafos, span, etc */
+    --fuente2: "Inter Tight", sans-serif;
+}
+
+/* -------------------------
+Selector universal de elementos
+--------------------------- */
+*{
+    /* Elimina los espacios predeterminados */
+    margin: 0;
+    padding: 0;
+    /* Evita que un contenedor cambie de tamaño al agregar espacios */
+    box-sizing: border-box;
+}
+
+/* -------------------------
+Selectores tipo ID
+--------------------------- */
+#topbar {
+    background-color: var(--color4);
+    color: var(--color3);
+    font-size: 0.8rem;
+    font-family: var(--fuente2);
+}
+#header {
+    background-color: var(--color3);
+    color: var(--color2);
+}
+#about {
+    background-color: var(--color5);
+    color: var(--color2);
+}
+#platos {
+    background-color: var(--color5);
+    color: var(--color2);
+}
+#services {
+   background-color: var(--color5);
+    color: var(--color2); 
+}
+#footer {
+    background-color: var(--color4);
+    color: var(--color3);
+}
+#horario {
+    background-image: url('../img/local.jpg');
+    background-size: cover;
+    background-position: center;
+    padding: 100px 20px;
+    display: flex;
+    justify-content: center; /* Centra la tarjeta horizontalmente */
+    align-items: center; /* Centra la tarjeta verticalmente */
+}
+#tarifas {
+    background-color: var(--color5);
+    color: var(--color4);
+}
+#testimonios {
+    background-color: var(--color5);
+    color: var(--color2);
+}
+#degustacion {
+    background-color: var(--color5);
+    color: var(--color2);
+}
+#contacto {
+    background-color: var(--color5);
+    color: var(--color2);
+}
+#map {
+    background-color: var(--color5);
+    color: var(--color2);
+}
+/* -------------------------
+Selectores tipo Etiqueta
+--------------------------- */
+html {
+    scroll-behavior: smooth;
+    /* Suaviza el salto del scroll vertical */
+}
+body {
+    font-family: var(--fuente1);
+    line-height: var(--espacing1);
+}
+/* Elimina los espacios que aparecen debajo del objeto */
+img, video {
+    display: block;
+}
+p {
+    margin-bottom: 20px;
+    font-family: var(--fuente2);
+    margin-top: 5px;
+}
+span {
+    margin-bottom: 10px;
+    font-family: var(--fuente2);
+}
+
+/* -------------------------
+Selectores tipo Class
+--------------------------- */
+/* Padding extra pequeño */
+.padding-xs {
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+/* Padding mediano */
+.padding-xm {
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+/* Padding extra grande */
+.padding-xl {
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+/* Ajustar el ancho del contenedor de pantalla */
+.container {
+    max-width: 85%;
+    margin: auto;
+}
+/* ------------------------- */
+/*          Top Bar          */
+/* ------------------------- */
+.topbar-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    /* Centrar verticalmente */
+}
+.topbar-container a {
+    color: var(--color3);
+    text-decoration: none;
+    padding: 0px 5px;
+}
+
+/* ------------------------- */
+/*           header          */
+/* ------------------------- */
+.nav-bar {
+    display: flex; /* Pone el logo y nav en la misma línea */
+    justify-content: space-between; /* Logo a la isquierda, menú a la derecha */
+    align-items: center; /* Centra verticalmente logo y texto */
+}
+/* Tamaño del logo */
+.nav-logo {
+    width: 200px;
+    height: auto;
+}
+.nav-menu-toggle {
+    /* Botón hamburguesa */
+    font-size: 2rem;  /* 32px */
+    cursor: pointer; /* Cambia el cursor (puntero) por una manito */
+    display: none; /* Ocultar el botón temporalmente en pantalla de escritorio */
+}
+
+.nav-menu {
+    display: flex; /* Organizar los elementos en una sola fila o columna */
+    gap: 25px; /* Espacio horizontal entre las palabras del menú */
+}
+.nav-menu a{
+    text-decoration: none; /* Quita el subrayado azul */
+    font-size: 1.25rem;
+    font-weight: normal;
+}
+.nav-menu-link {
+    display: inline-block;
+    /* Trata cada enlace como una caja */
+    color: var(--color2);
+    padding: 13px 17px;
+    text-decoration: none;
+    border-radius: 20px;
+    transition: all 0.4s ease-in-out;
+}
+.nav-menu-link:hover {
+    background-color: var(--color1);
+    color: var(--color5);
+}
+.nav-menu-link-active {
+    background-color: var(--color1);
+    color: var(--color5);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+.sticky-top {
+    /* Deja el elemento pegado cuando llegue a 
+    la posición 0 de la parte superior de la ventana*/
+    position: sticky;
+    top: 0px;
+    border-bottom: 1px solid var(--color6);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    /* Controla la profundidad de la caja.
+    Mientras más alto sea el número, más "encima" se 
+    mostrará la caja */
+    z-index: 1000;
+}
+/* -------------------------- */
+/*     Nuestra Historia       */
+/* -------------------------- */
+
+.container-about {
+    display: flex;
+    align-items: center; /* Centra verticalmente el texto con la imagen */
+    justify-content: space-between;
+    gap: 60px; /* Espacio de separación entre el texto y la imagen */
+    padding: 60px;
+}
+.about-texto{
+    flex: 1;
+    display: flex; /* Se vuelve contenedor para sus hijos */
+    flex-direction: column; /* Alinea */
+    justify-content: center;
+}
+.about-texto span{
+    color: var(--color1);
+    font-size: 13px;
+}
+.about-texto h2{
+    font-size: 50px;
+    font-weight: normal;
+}
+
+.about-texto a{
+    align-self: flex-start;  
+    padding: 10px 20px;
+    background-color: var(--color1);
+    color: var(--color5);
+    text-decoration: none;
+    border-radius: 4px;
+    transition: 0.3s ease-in-out;
+} 
+.about-texto a:hover {
+    filter: brightness(1.2); /*Aumenta el brillo */
+    transform: scale(1.1);
+}
+.about-texto p{
+    color: var(--color6);
+}
+.about-img {
+    flex: 1; /* Ocupa el otro 50% */
+    display: flex; /* Para que la imagen llene bien el espacio */
+}
+.about-img img{
+    width: 500px;
+    height: 420px;
+    object-fit: cover; /* Evita que la foto se deforme si el texto es largo */
+    border-radius: 15px;
+}
+
+/* ---------------------------- */
+/* Platos populares */
+/* ---------------------------- */
+
+.titulo-platos {
+    text-align: center;
+    margin-bottom: 30px;
+}
+.titulo-platos span {
+    color: var(--color1);
+    font-size: 13px;
+}
+.titulo-platos h2 {
+    font-size: 50px;
+    font-weight: normal;
+}
+.populares {
+    display: flex;
+    flex-direction: column;
+    gap: 25px; /* Espacio entre cada columna */
+    max-width: 850px; /* Reducir el ancho maximo */
+    margin: 0 auto; /* Centra toda la lista en la pantalla */
+    padding: 40px 20px;
+}
+.tarjeta-populares {
+    background-color: var(--color3);
+    border: 1px solid var(--color6);
+    border-radius: 15px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.tarjeta-populares img {
+    width: 150px;
+    height: 150px;
+    border-radius: 40%;
+    object-fit: cover; /* Que la foto se adapte al circulo */
+}
+.tarjeta-populares >div {
+    flex: 1; /* Para que el div interno ocupe todo el espacio restante de la tarjeta */
+}
+.tarjeta-populares h3 {
+    display: flex;
+    justify-content: space-between;
+}
+.tarjeta-populares h3 span {
+    font-size: 18px;
+    font-family: var(--fuente1);
+}
+.tarjeta-populares p {
+    color: var(--color6);
+}
+/* ------------------------- */
+/* Sección de Servicios */
+/* ------------------------- */
+.container-servicio {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    max-width: 1200px;
+    padding: 20px;
+    margin: 0 auto;
+}
+.tarjeta-servicios {
+    flex: 1;
+    background-color: var(--color3);
+    border: 1px solid var(--color6);
+    border-radius: 15px;
+    padding: 20px;
+    text-align: left;
+}
+.tarjeta-servicios h3{
+    font-size: 24px;
+    font-weight: 590;
+    margin: 0 0 10px 0;
+}
+.tarjeta-servicios p{
+    font-size: 13px;
+    margin: 0;
+    font-weight: bold;
+}
+.icono-servicios {
+    width: 40px;
+    height: 40px;
+    background-color: var(--color1);
+    border-radius: 50%;
+    margin-bottom: 10px;
+    /* Para centrar el icono interior */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.icono-servicios i{
+    display: block; /* Para quitar espacios en blanco predeterminadas */
+    font-size: 18px;
+    color: var(--color3);
+}
+
+/* Responsive para las imágenes */
+.img-fluid {
+    width: 100%;
+    height: auto;
+}
+
+/* Centra cualquier texto o elemento hijo */
+.text-center {
+    text-align: center; /* Centra el texto horizontalmente */
+    /* Separación del bloque del título de las tarjetas de platos */
+    margin-bottom: 20px; /* Separa el texto de las tarjetas */
+    display: block; /* Elimina los espacios blancos restantes */
+    width: 100%; /* Se centra en el ancho total */
+}
+
+/* Aumentar el brillo al boton de ordernar 
+.btn-ordenar:hover {
+    filter: brightness(1.1); /*Aumenta el brillo */
+    /*outline-offset: 6px;  Efecto del borde alejandose al pasar el mouse */
+
+/* Responsive para video */
+.video-fluid {
+    width: 100%;
+    height: 600px;
+    aspect-ratio: 16 / 9;
+} 
+.container-video {
+    margin: 0 auto;
+
+}
+/* -------------------------------- */
+/*     Tabla de horario de atención */
+/* -------------------------------- */
+.tarjeta-horario {
+    background-color: var(--color3);
+    border: 1px solid var(--color6);
+    border-radius: 15px;
+    padding: 45px;
+    max-width: 550px;
+    width: 100%;
+    text-align: center;
+}
+.tarjeta-horario h2{
+    font-size: 45px;
+    font-weight: 590;
+    
+}
+.tarjeta-horario p{
+    font-size: 14px;
+    color: var(--color6);
+}
+.icono-horario {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--color1); 
+    width: 75px; 
+    height: 75px; 
+    border-radius: 50%;  
+    margin: -75px auto 5px auto;
+}
+.icono-horario i{
+    color: var(--color5);
+    font-size: 24px;
+}
+.tabla-horario {
+    width: 100%;
+    border-collapse: collapse;
+    border-spacing: 1;
+    background-color: var(--color7cros);
+    border: 1px solid var(--color8cafs);
+}
+.tabla-horario thead th {
+    background-color: var(--color9th);
+    text-transform: uppercase;
+    border-bottom: var(--color8cafs);
+    padding: 14px;
+    letter-spacing: 1px;
+}
+.tabla-horario tbody td {
+    padding: 10px 18px;
+    text-align: left;
+    border-bottom: 1px solid var(--color8cafs);
+}
+
+/* --------------------------- */
+/*       Testimonios           */
+/* --------------------------- */
+.conteiner-testimonio {
+    max-width: 1200px;
+    width: 100%;             
+    box-sizing: border-box;  
+    display: flex;
+    gap: 40px;               
+    margin: 15px auto 0;
+    align-items: flex-start; 
+}
+.titulo-testimonio {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 20px 0px;
+}
+.titulo-testimonio span{
+    color: var(--color1);
+    font-size: 13px;
+}
+.titulo-testimonio h2{
+    font-size: 50px;
+    font-weight: normal;
+}
+.imagenes-testimonio {
+    flex: 1;
+    display: flex;
+    gap: 20px;
+    min-width: 0; /* Rompe el ancho mínimo intrínseco de Flexbox que causa el desborde */
+}
+.imagenes-testimonio img{
+    flex: 1;                 /* Hace que ambas imágenes se repartan el espacio 50/50 equitativamente */
+    width: 100%;             /* Se adaptan al 100% de ese espacio asignado */
+    max-width: 100%;         /* Restricción total contra desbordes */
+    height: 360px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+.img-alta {
+    margin-top: -20px;
+}
+.img-baja {
+    margin-top: 30px;
+}
+.bloque-testimonio {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    min-width: 0;
+}
+.tarjeta-opinion {
+    background-color: var(--color3);
+    border: 1px solid var(--color6);
+    border-radius: 12px;
+    padding: 30px 30px 10px;
+}
+.tarjeta-opinion .estrellas {
+    margin-top: 25px;
+}
+.tarjeta-opinion .estrellas i{
+    display: inline-block;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+.tarjeta-opinion p{
+    margin: 0;
+    color: var(--color6);
+}
+.tarjeta-opinion i{
+    display: block;
+    font-size: 22px;
+    color: var(--color1);
+    margin-bottom: 20px;
+}
+
+/* -------------------------------- */
+/*        Sección de contacto       */
+/* -------------------------------- */
+.titulo-contacto {
+    text-align: center;
+    margin-bottom: 40px;
+}
+.titulo-contacto span{
+    color: var(--color1);
+    font-size: 13px;
+}
+.titulo-contacto h2{
+    font-size: 50px;
+    font-weight: normal;
+}
+.container-contacto {
+    max-width: 800px; 
+    margin: 0 auto;     
+}
+.tarjeta-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.tarjeta-form form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.form-control {
+    display: block;
+    /* Se trabajará como una caja */
+    width: 100%;
+    padding: 10px 20px;
+    margin-bottom: 10px;
+    background-color: var(--color3);
+    font: inherit;
+    /* Heredar la fuente de body */
+    border: none;
+    /* Quitaer el borde */
+    outline: none;
+    border-bottom: 1px solid var(--color6);
+}
+.form-link {
+    color: var(--color1);
+    text-decoration: none;
+}
+.form-control-noresize {
+    resize: none;
+}
+.form-submit {
+    background-color: var(--color1);
+    color: var(--color3);
+    padding: 15px 20px;
+    border: none;
+    margin-top: 15px;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: all 0.3s ease-in-out;
+}
+/* -------------------------- */
+/*       Sección del mapa     */
+/* -------------------------- */
+.container-map {
+    max-width: 90%;
+    width: 100%;
+    height: 400px;  
+    margin: 0 auto;
+    padding: 0 40px;   
+}
+.container-map iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    border-radius: 15px; /* Mantiene tus bordes redondeados */
+}
+/* ----------------------------------- */
+/*            Botón scroll up          */
+/* ----------------------------------- */
+.scroll-up {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+
+    width: 45px;
+    height: 45px;
+    text-align: center;
+    /* Centrar horizontalmente */
+    line-height: 45px;
+    /* Centrar verticalmente */
+
+    background-color: var(--color1);
+    color: var(--color3);
+    border: 1px solid var(--color2);
+}
+/* ----------------------------------- */
+/*           Sección de footer         */
+/* ----------------------------------- */
+.footer-principal {
+    display: flex;
+    justify-content: space-between; /* Empuja un bloque a la izquierda y el otro a la derecha */
+    align-items: center;            /* Los centra verticalmente entre sí */
+    flex-wrap: wrap;                /* Si la pantalla es muy chica, ceden con elegancia */
+    gap: 30px;
+}
+.logo-footer {
+    padding-top: 20px;
+}
+.logo-footer img {
+    height: 80px;       
+    width: auto;        /* Mantiene la proporción original para que no se estire feo */
+    display: block;
+}
+/* Bloque izquierdo de marca y redes */
+.footer-marca {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.redes-footer {
+    display: flex;
+    gap: 12px;
+}
+.redes-footer a {
+    color: var(--color3);
+    background-color: var(--color1);
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+.redes-footer a:hover {
+    transform: translateY(-3px);
+    background-color: var(--color3);
+    color: var(--color1);
+}
+
+/* Bloque Derecho de enlaces*/
+.footer-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end; /* Alinea los textos al borde derecho */
+    gap: 10px;
+}
+.footer-direccion {
+    margin: 0;
+    font-size: 14px;
+    color: var(--color3);
+}
+.footer-direccion i {
+    color: var(--color1);
+    margin-right: 5px;
+    text-decoration: none;
+}
+.footer-nav {
+    display: flex;
+    gap: 20px;
+}
+.footer-nav a {
+    color: var(--color3);
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+.footer-nav a:hover {
+    color: var(--color1);
+}
+
+/* Línea divisoria */
+.divisor-footer {
+    border: 0;
+    border-top: 1px solid var(--color2);
+    margin: 25px 0 15px 0;
+}
+.copyright {
+    text-align: center;
+    font-size: 12px;
+    margin: 25px 0 0;
+}
+
+/* ################################################################# */
+/*                    TITULO PARA PAGINAS INTERNAS                   */
+/* ################################################################# */
+.presentacion-interna {
+    background-color:var(--color3); 
+}
+.container-presentacion {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+}
+/* (Inicio -> Menú) */
+.subtitulo {
+    font-size: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 10px;
+    color: var(--color1);
+}
+.subtitulo a {
+    color: var(--color1);
+    text-decoration: none;
+    font-weight: bold;
+}
+.subtitulo span {
+    margin: 0 5px;
+    color: var(--color1);
+}
+/* Título General del Main */
+.titulo-seccion {
+    color: var(--color1);
+    font-size: 35px;
+}
+.titulo-seccion-interna {
+    font-size: 50px;
+    font-weight: normal;
+}
+/* Caja contenedora del Banner */
+.banner-interno-box {
+    width: 100%;
+    border-radius: 15px;
+    overflow: hidden;    /* Recorta la imagen para que herede las curvas */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+.banner-interno-img {
+    width: 100%;
+    height: 260px;       /* Altura regulada para que no tape toda la pantalla */
+    object-fit: cover;   /* Mantiene la escala de la imagen perfecta */
+    display: block;
+}
+/* ################################## */
+/*                 MENU               */
+/* ################################## */
+.seccion-carta {
+    background-color: var(--color5);
+    color: var(--color2);
+}
+.lista-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 25px; /* Espacio entre cada columna */
+    max-width: 950px; /* Reducir el ancho maximo */
+    margin: 0 auto; /* Centra toda la lista en la pantalla */
+    padding: 40px 20px;
+}
+.tarjeta-menu {
+    background-color: var(--color3);
+    border: 1px solid var(--color6);
+    border-radius: 15px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.tarjeta-menu img {
+    width: 100px;
+    height: 100px;
+    border-radius: 45%;
+    object-fit: cover; /* Que la foto se adapte al circulo */
+}
+.tarjeta-menu >div {
+    flex: 1;
+}
+.tarjeta-menu h3{
+    display: flex;
+    justify-content: space-between;
+}
+.tarjeta-menu h3 span {
+    font-size: 18px;
+    font-family: var(--fuente1);
+}
+.tarjeta-menu p {
+    color: var(--color6);
+}
+.titulo-menu {
+    text-align: center;
+}
+.titulo-menu h2{
+    font-size: 50px;
+    font-weight: normal;
+}
+.bebidas >div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    width: 100%;
+}
+
+/* ################################## */
+/*               NOSOTROS             */
+/* ################################## */
+.seccion-pilares {
+    background-color: var(--color5);
+    padding: 60px 20px;
+}
+.container-pilares {
+    display: flex;
+    flex-direction: row; /* Los alinea uno al lado del otro */
+    justify-content: center;  /* Los centra en el espacio disponible */
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.box-pilar {
+    background-color: var(--color3);
+    border: 1px solid var(--color6); 
+    border-radius: 15px; 
+    padding: 30px 20px 0;
+    text-align: center;
+    
+    /* Hace que las 3 cajas crezcan y ocupen exactamente el mismo tamaño */
+    flex: 1; 
+    box-sizing: border-box; /* Para que no se desaliñe con el padding y mantenga su tamaño */
+    
+    /* Flexbox interno para asegurar un orden vertical */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.box-pilar p {
+    color: var(--color6);
+    font-size: 13px;
+}
+.box-pilar h3 {
+    font-size: 24px;
+    font-weight: 590;
+    margin: 0 0 10px 0;
+}
+.icono-pilar {
+    font-size: 42px;
+    color: var(--color1);
+    margin-bottom: 18px;
+}
+
+.seccion-alma {
+    background-color: var(--color5);
+    padding: 20px 20px 80px;
+}
+.container-alma {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 50px;
+    max-width: 90%;
+    margin: 0 auto;
+}
+.img-alma .texto-alma {
+    flex: 1;
+}
+.img-alma img {
+    width: 500px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+.texto-alma span {
+    color: var(--color1);
+    font-size: 13px;
+    letter-spacing: 1px;
+    display: block;
+    margin-bottom: 4px;
+}
+.texto-alma h2 {
+    font-size: 50px;
+    margin: 4px 0 15px 0;
+    font-weight: normal;
+}
+.texto-alma p {
+    font-size: 15px;
+    color: var(--color6);
+    margin-bottom: 20px;
+}
+
+/* ################################## */
+/*                 BLOG               */
+/* ################################## */
+.seccion-blog {
+    background-color: var(--color5); 
+    padding: 60px 20px 10px;
+    max-width: 900%;
+}
+.container-blog {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 35px;
+}
+.tarjeta-blog {
+    background-color: var(--color3); 
+    border: 1px solid var(--color6);  
+    border-radius: 15px;       
+    width: 100%;         
+    padding: 30px; 
+    box-sizing: border-box;
+    
+    display: flex;             
+    align-items: center;
+    gap: 30px;
+}
+.tarjeta-blog img {
+    width: 240px; 
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+    flex-shrink: 0;
+}
+.tarjeta-blog > div {
+    flex: 1;
+}
+.tarjeta-blog span {
+    color: var(--color1);
+    font-size: 12px;
+    letter-spacing: 1px;
+    display: block;
+    margin-bottom: 6px;
+}
+.tarjeta-blog h3 {
+    font-size: 22px;
+    margin: 0 0 15px 0;
+    font-weight: normal;
+}
+.tarjeta-blog p {
+    font-size: 15px;
+    margin: 0 0 12px 0; 
+    color: var(--color6);
+}
+
+/* ---------------------------------------------------------------
+    DISEÑO RESPONSIVE PARA LAPTOP
+   ---------------------------------------------------------------*/
+@media (max-width: 1200px) {
+    .container {
+        width: 100%;
+        max-width: 100%; 
+        padding-left: 20px;
+        padding-right: 20px;
+        box-sizing: border-box;
+        overflow: hidden;
+    }
+
+    .conteiner-testimonio {
+        gap: 30px; /* Reducimos el espacio entre columnas para ganar 30px libres */
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .bloque-testimonio {
+        flex: 1;
+        min-width: 0; /* Permite que la columna de texto se adapte */
+    }
+
+    .imagenes-testimonio {
+        flex: 1;
+        min-width: 0; /* Rompe el ancho rígido que causa la franja naranja */
+        display: flex;
+    }
+
+    .imagenes-testimonio img {
+        flex: 1;
+        width: 100%;     
+        max-width: 100%;
+        height: 340px;   
+        object-fit: cover;
+    }
+}
+
+/* ---------------------------------------------------------------
+    DISEÑO RESPONSIVE PARA TABLET (TABLETAS EN POSICION VERTICAL)
+   ---------------------------------------------------------------*/
+@media (max-width: 992px) {
+
+    /* --- 1. Ajustes Generales y Contenedores --- */
+    .container {
+        max-width: 90%; 
+    }
+
+    .nav-menu-toggle {
+        display: block; /* Pone visible el botón hamburguesa */
+        color: var(--color2);
+    }
+
+    .nav-menu {
+        flex-direction: column; /* Los elementos del menú en columna */
+
+        /* Posicionamiento del menú */
+        position: absolute;
+        top: 70px;
+        right: 0px;
+        width: 240px;
+        background-color: var(--color3);
+        padding: 1rem;
+        border-radius: 12px;
+        box-shadow: 0px 8px 24px var(--color4);
+        z-index: 1000; /* Coloca el menú encima de los demás elementos */
+
+        /* Ocultamos el menú */
+        opacity: 0; /* Inicialmente transparente */
+        visibility: hidden; /* Inicialmente oculto */
+        transform: translateY(-12px); /* Lo desplaza ligeramente hacia arriba */
+        transition: all 0.3s ease-in-out;
+    }
+
+    .nav-menu-link {
+        border-radius: 8px;
+        padding: 12px;
+        border-bottom: 1px solid var(--color2);
+    }
+
+    /* Alterna la visualización del menú (encendido/apagado).
+       Se ejecuta desde javascript */
+    .nav-menu.active {
+        opacity: 1; /* Pone visible el menú */
+        visibility: visible; /* Permite interactuar con el menú */
+        transform: translateY(0); /* Regresa el menú a su posición de origen */
+    }
+
+    /* --- 3. Sección About (Inicio / Nosotros) --- */
+    .container-about {
+        flex-direction: column; /* Se apila verticalmente: texto arriba, imagen abajo */
+        gap: 35px;
+        padding: 40px 20px;
+        text-align: center;
+    }
+
+    .about-texto a {
+        align-self: center; /* Centramos el botón de acción en tablets */
+    }
+
+    .about-img {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .about-img img {
+        max-width: 100%;
+        height: auto; /* La imagen se vuelve totalmente fluida */
+    }
+
+    /* --- 4. Títulos Generales (Reducción de fuentes gigantes) --- */
+    .about-texto h2,
+    .titulo-platos h2,
+    .titulo-testimonio h2,
+    .titulo-contacto h2,
+    .titulo-seccion-interna {
+        font-size: 38px; /* Bajamos de 50px a 38px para que no rompa renglón feo */
+    }
+
+    /* --- 5. Servicios (Las 3 Tarjetas en Fila) --- */
+    .container-servicio {
+        flex-direction: column; /* Pasa de fila a una columna vertical limpia */
+        gap: 20px;
+        padding: 20px;
+    }
+
+    /* --- 6. Testimonios (Imágenes cruzadas + Opiniones) --- */
+    .conteiner-testimonio {
+        flex-direction: column; /* Apilamos las fotos arriba y los comentarios abajo */
+        gap: 40px;
+        padding: 20px;
+    }
+
+    .imagenes-testimonio {
+        width: 100%;
+    }
+
+    .img-alta, .img-baja {
+        margin-top: 0; /* Eliminamos el desfase vertical para que se alineen bonito */
+    }
+
+    .imagenes-testimonio img {
+        height: 280px; /* Reducimos la altura para que no ocupe toda la pantalla de la tablet */
+    }
+
+    /* --- 7. Video e Iframe del Mapa --- */
+    .video-fluid {
+        height: 400px; /* Evitamos que el video quede gigante verticalmente */
+    }
+
+    .container-map {
+        padding: 0 20px;
+        height: 320px;
+    }
+
+    /* --- 8. Footer Principal --- */
+    .footer-principal {
+        flex-direction: column; /* Todo al centro en vertical */
+        text-align: center;
+        gap: 25px;
+    }
+
+    .footer-info {
+        align-items: center; /* Alinea textos y dirección al centro, ya no a la derecha */
+    }
+
+    .footer-nav {
+        justify-content: center;
+        flex-wrap: wrap; /* Si los enlaces de navegación son largos, ceden en línea */
+    }
+
+    /* ==========================================================================
+       RESPONSIVE: INTERNAS (MENU, NOSOTROS, BLOG Y CONTACTO) - 992px
+       ========================================================================== */
+
+    /* --- MENU --- */
+    .titulo-menu h2 {
+        font-size: 38px; /* Reducimos el título principal del menú */
+    }
+    
+    .lista-menu {
+        max-width: 100%;
+        padding: 20px 10px; 
+    }
+
+    /* --- NOSOTROS (PILARES) --- */
+    .container-pilares {
+        flex-direction: column; /* Cambia las 3 cajas horizontales a una sola fila vertical */
+        gap: 25px;
+        max-width: 100%;
+    }
+    
+    .box-pilar {
+        padding: 25px 20px; /* Rediseñamos el relleno interno */
+    }
+
+    /* --- NOSOTROS (ALMA DEL WOK) --- */
+    .container-alma {
+        flex-direction: column; /* Apila la imagen arriba y el texto abajo */
+        gap: 30px;
+        text-align: center;
+    }
+
+    /* Corregimos tu selector .img-alma y .texto-alma para flex */
+    .container-alma > div {
+        flex: none;
+        width: 100%;
+    }
+
+    .container-alma img {
+        width: 100%;       /* La imagen ahora se estira a lo ancho de la tablet */
+        max-width: 550px;  /* Evitamos que crezca infinitamente */
+        height: 320px;     /* Mantenemos una altura estilizada y equilibrada */
+        margin: 0 auto;
+        display: block;
+    }
+
+    .texto-alma h2 {
+        font-size: 38px; /* Ajustamos el h2 para que mantenga coherencia visual */
+    }
+
+    /* --- BLOG --- */
+    .seccion-blog {
+        max-width: 100%; /* Corregimos el detalle del 900% original */
+        padding: 40px 15px;
+    }
+
+    .tarjeta-blog {
+        gap: 20px;
+        padding: 20px; /* Comprimimos un poquito el relleno en pantallas medianas */
+    }
+
+    .tarjeta-blog img {
+        width: 180px;  /* Achicamos la imagen de los artículos ligeramente */
+        height: 160px; /* Reducimos la altura proporcionalmente para que no aplaste el texto */
+    }
+
+    .tarjeta-blog h3 {
+        font-size: 20px; /* Bajamos un pelín el título del artículo */
+    }
+}
+
+/* ---------------------------------------------------------------
+    DISEÑO RESPONSIVE PARA CELULAR ESTÁNDAR (POSICION VERTICAL)
+   ---------------------------------------------------------------*/
+@media (max-width: 768px) {
+
+    /* --- 1. Ajustes de Fuentes y Contenedores --- */
+    .about-texto h2,
+    .titulo-platos h2,
+    .titulo-testimonio h2,
+    .titulo-contacto h2,
+    .titulo-seccion-interna,
+    .titulo-menu h2,
+    .texto-alma h2,
+    .tarjeta-horario h2 {
+        font-size: 30px 
+    }
+
+    /* --- 2. Menú de Platos (Inicio y Carta) --- */
+    .tarjeta-populares, 
+    .tarjeta-menu {
+        flex-direction: column; /* La foto se apila arriba del texto */
+        text-align: center;
+        padding: 20px;
+    }
+
+    .tarjeta-populares h3, 
+    .tarjeta-menu h3 {
+        flex-direction: column; /* Nombre arriba, precio abajo */
+        gap: 5px;
+        align-items: center;
+    }
+
+    /* --- 3. Sección de Testimonios --- */
+    .imagenes-testimonio {
+        flex-direction: column; /* Las dos fotos testimoniales pasan a estar una abajo de la otra */
+        align-items: center;
+    }
+
+    .imagenes-testimonio img {
+        width: 100%;
+        max-width: 400px;
+        height: 240px;
+    }
+
+    .container-contacto{
+        padding: 20px;
+    }
+
+    /* --- 4. Blog (Página Interna) --- */
+    .tarjeta-blog {
+        flex-direction: column; /* Foto arriba, texto abajo */
+        text-align: center;
+    }
+
+    .tarjeta-blog img {
+        width: 100%;
+        max-width: 350px;
+        height: 200px;
+    }
+
+    /* --- 5. Elementos Multimedia --- */
+    .video-fluid {
+        height: 260px; /* Altura ideal para reproductores en móvil */
+    }
+}
+
+/* ---------------------------------------------------------------
+    DISEÑO RESPONSIVE PARA CELULAR PEQUEÑO (POSICION VERTICAL)
+   ---------------------------------------------------------------*/
+@media (max-width: 480px) {
+
+    /* --- 1. Ajustes de Fuentes Fuertes --- */
+    .about-texto h2,
+    .titulo-platos h2,
+    .titulo-testimonio h2,
+    .titulo-contacto h2,
+    .titulo-seccion-interna,
+    .titulo-menu h2,
+    .texto-alma h2,
+    .tarjeta-horario h2 {
+        font-size: 26px 
+    }
+
+    /* --- 2. Topbar y Navbar --- */
+    .topbar-container {
+        font-size: 12px; 
+    }
+
+    .nav-logo {
+        width: 150px; /* Reducimos el logo para dar espacio a la hamburguesa */
+    }
+
+    /* --- 3. Horarios y Tablas --- */
+    .tarjeta-horario {
+        padding: 25px 15px; /* Menos padding para no apretar la tabla */
+    }
+
+    .tabla-horario tbody td, 
+    .tabla-horario thead th {
+        padding: 8px 10px; /* Compactamos la tabla para que no genere scroll horizontal */
+        font-size: 13px;
+    }
+
+    /* --- 4. Footer --- */
+    .footer-nav {
+        flex-direction: column; /* Enlaces del footer uno abajo del otro */
+        gap: 12px;
+    }
+}

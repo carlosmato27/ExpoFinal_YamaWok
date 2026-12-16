@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- titulo de la página que aparecen en el navegador -->
+    <title>Menu</title>
+
+    <!-- Enlazar el HTML con la hoja de estilos externa CSS -->
+     <link rel="stylesheet" href="../css/styles.css">
+     <!-- Enlazar el HTML con el favicon -->
+      <link rel="shortcut icon" href="../img/isologo_yamawok.ico" type="image/x-icon">
+     
+      <!-- Enlazar HTML con fuentes externas de google fonts -->
+     <!-- Instrument Serif -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+     <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+     <!-- Inter Tight -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+     <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+     
+     <!-- Enlazar HTML con la libreria de icono de font-awesome -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body>
+    <!-- Seccion Barra superior -->
+    <section id="topbar" class="padding-xs">
+        <div class="container">
+            <div class="topbar-container">
+                <div class="topbar-contacts">
+                    <a target="_blank" href="tel:+593123456">
+                        <i class="fa-solid fa-phone"></i>
+                        (+51) 976-446-775
+                    </a>
+                    <a target="_blank" href="mailto:yamawok@gmail.com">
+                        <i class="fa-regular fa-envelope"></i>
+                        yamawok@gmail.com
+                    </a>
+                </div> <!-- fin de topbar-contacts -->
+
+                <div class="topbar-social">
+                    <a target="_blank" href="https://www.facebook.com/people/Yama-Wok/61571226088675/">
+                        <i class="fa-brands fa-facebook"></i>
+                    </a>
+
+                    <a target="_blank" href="https://www.instagram.com/yamawok/?hl=es">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    
+                </div> <!-- fin del top-bar social -->
+            </div> <!-- fin de topbar-container -->
+        </div> <!-- fin del container -->
+    </section> <!-- fin del topbar -->
+
+    <!-- Cabecera de la página -->
+    <header id="header" class="padding-xs sticky-top">
+        <div class="container">
+            <div class="nav-bar">
+                <div class="nav-logo">
+                    <a href="../../index.html">
+                        <img class="img-fluid" src="../img/logosinfondo.png" alt="">
+                    </a>
+                </div>
+
+                <!-- Botón hamburguesa -->
+                <div class="nav-menu-toggle">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+
+                <!-- Barra de menú -->
+                <nav class="nav-menu">
+                    <a class="nav-menu-link" href="../../index.html">Inicio</a>
+                    <a class="nav-menu-link" href="nosotros.html">Nosotros</a>
+                    <a class="nav-menu-link nav-menu-link-active" href="menu.html">Menú</a>
+                    <a class="nav-menu-link" href="blog.html">Blog</a>
+                    <a class="nav-menu-link" href="contacto.html">Contacto</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+    <!-- Contenido principal de la página -->
+    <main>
+        <!-- Titulo de incio de pagina interna -->
+         <section class="presentacion-interna padding-xm">
+            <div class="container-presentacion"> 
+               <!-- Título interno -->
+                <span class="titulo-seccion">MENÚ</span>
+              <h1 class="titulo-seccion-interna">Nuestra carta nikkei</h1>     
+              <!-- subtitulo interno -->
+              <div class="subtitulo">
+                  <a href="../../index.html">Inicio</a> <span>&rarr;</span> <span>Menú</span>
+              </div>
+            
+              <!-- El Banner interno -->
+              <div class="banner-interno-box">
+                  <img src="../img/nubesbanner.avif" alt="" class="banner-interno-img">
+              </div>
+           </div>
+         </section>
+
+         <!-- Incio del Menú -->
+          <!-- woks tradicionales -->
+          <section class="seccion-carta padding-xm">
+            <div class="titulo-platos">
+                <span>
+                    <i class="fa-solid fa-bowl-food"></i> MENU
+                </span>
+                <h2>Woks tradicionales</h2>
+            </div>
+            <div class="lista-menu">
+                <div class="tarjeta-menu">
+                    <img src="../img/yakimeshi.jpeg" alt="">
+                    <div>
+                        <h3>Yakimeshi<span>S/ 28.0</span></h3>
+                        <hr>
+                        <p>Arroz, huevo, vegetales y salsa (Disponible con proteína o versión vegetariana)</p>
+                    </div>
+                </div>
+                <div class="tarjeta-menu">
+                    <img src="../img/yakiudon.jpg" alt="">
+                    <div>
+                        <h3>Yakiudon<span>S/ 28.0</span></h3>
+                        <hr>
+                        <p>fideos, vegetales y salsa (Disponible con proteína o versión vegetariana)</p>
+                    </div>
+                </div>
+            </div>                        
+          </section>
+
+          <!-- Sopas y ramen -->
+           <section class="seccion-carta padding-xs">
+            <div class="titulo-menu">
+                <h2>Sopa & ramen</h2>
+            </div>
+            <div class="lista-menu">
+                <div class="tarjeta-menu">
+                    <img src="../img/miso-soup.webp" alt="">
+                    <div>
+                        <h3>Miso soup<span>S/ 28.0</span></h3>
+                        <hr>
+                        <p>Fideos, vegetales y caldo miso</p>
+                    </div>
+                </div>
+                <div class="tarjeta-menu">
+                    <img src="../img/shoyu-ramen.png" alt="">
+                    <div>
+                        <h3>Shoyu ramen<span>S/ 29.0</span></h3>
+                        <hr>
+                        <p>Caldo a base de cerdo y pollo, fideos ramen, láminas de chasu, huevo y cebolla china</p>
+                    </div>
+                </div>
+                <div class="tarjeta-menu">
+                    <img src="../img/misoramen.webp" alt="">
+                    <div>
+                        <h3>Miso ramen<span>S/ 29.0</span></h3>
+                        <hr>
+                        <p>Caldo a base de cerdo, pollo y miso (pasta de soja fermentada), fideos ramen, láminas de chasu, huevo y cebolla china</p>
+                    </div>
+                </div>
+            </div>                        
+          </section>
+
+          <!-- Extras -->
+           <section class="seccion-carta padding-xs">
+            <div class="titulo-menu">
+                <h2>Extras</h2>
+            </div>
+            <div class="lista-menu">
+                <div class="tarjeta-menu">
+                    <img src="../img/takoyakis.webp" alt="">
+                    <div>
+                        <h3>Tokoyakis<span>S/ 14.0</span></h3>
+                        <hr>
+                        <p>Harina, dashi, huevo, pulpo (6 Und)</p>
+                    </div>
+                </div>
+                <div class="tarjeta-menu">
+                    <img src="../img/gyozasligero.jpg" alt="">
+                    <div>
+                        <h3>Gyozas<span>S/ 14.0</span></h3>
+                        <hr>
+                        <p>Relllenas de cerdo, pollo o veggie (4 Und)</p>
+                    </div>
+                </div>
+            </div>                        
+          </section>
+
+          <!-- Postres -->
+           <section class="seccion-carta padding-xs">
+            <div class="titulo-menu">
+                <h2>Postres</h2>
+            </div>
+            <div class="lista-menu">
+                <div class="tarjeta-menu">
+                    <img src="../img/taiyaki.jpg" alt="">
+                    <div>
+                        <h3>Taiyaki<span>S/ 8.0</span></h3>
+                        <hr>
+                        <p>Harina, huevo y relleno del día</p>
+                    </div>
+                </div>
+            </div>                        
+          </section>
+
+          <!-- Bebidas -->
+           <section class="seccion-carta padding-xs">
+            <div class="titulo-menu">
+                <h2>Bebidas & Refrescos</h2>
+            </div>
+            <div class="lista-menu">
+                <div class="tarjeta-menu bebidas">
+                    <div>
+                        <h3>Lemony matcha soda<span>S/ 14.0</span></h3>
+                        <hr>
+                        <h3>Jazmin soda<span>S/ 12.0</span></h3>
+                        <hr>
+                        <h3>Maracuyeah<span>S/ 12.0</span></h3>
+                        <hr>
+                        <h3>Infusiones<span>S/ 9.0</span></h3>
+                        <hr>
+                        <h3>Sidra "Chancho cojo"<span>S/ 20.0</span></h3>
+                        <hr>
+                        <h3>Cerveza "Servus"<span>S/ 19.0</span></h3>
+                        <hr>
+                        <h3>Agua c/gas<span>S/ 7.0</span></h3>
+                        <hr>
+                        <h3>Gaseosa<span>S/ 10.0</span></h3>
+                    </div>
+                </div>
+            </div>                        
+          </section>
+        
+
+        <!-- Pie de pagina -->
+    <footer id="footer" class="padding-xs">
+        <div class="container">
+            <div class="footer-principal">
+                <div class="footer-marca">
+                    <div class="logo-footer">
+                        <a href="../../index.html">
+                          <img class="img-fluid" src="../img/logosinfondo.png" alt="">
+                        </a>
+                    </div>
+                    <div class="redes-footer">
+                        <a href="https://www.facebook.com/people/Yama-Wok/61571226088675/" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="https://www.tiktok.com/@yamawok" target="_blank"><i class="fa-brands fa-tiktok"></i></a>
+                        <a href="https://www.youtube.com/watch?v=X50KUF2at1w" target="_blank"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="https://www.whatsapp.com/?lang=es" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+                        <a href="https://www.instagram.com/yamawok/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://pe.linkedin.com/" target="_blank"><i class="fa-brands fa-linkedin"></i>
+                    </div>
+                </div>
+
+                <div class="footer-info">
+                    <p class="footer-direccion">
+                        <i class="fa-solid fa-location-dot"></i> Bolívar 209, Cercado - Arequipa
+                    </p>
+                    <nav class="footer-nav">
+                        <a href="../../index.html">Inicio</a>
+                        <a href="nosotros.html">Nosotros</a>
+                        <a href="menu.html">Menú</a>
+                        <a href="contacto.html">Contacto</a>
+                    </nav>
+                </div>
+            </div>
+
+            <hr class="divisor-footer">
+            <div class="copyright">
+                &copy; 2026 Yama Wok - Todos los derechos reservados
+            </div>
+        </div>
+    </footer>
+
+    <!-- Boton scroll-up -->
+    <a class="scroll-up" href="#">
+        <i class="fa-solid fa-angle-up"></i>
+    </a>
+    
+    <!-- Enlazar el HTML con el archivo de scripts javascript -->
+    <script src="../js/scripts.js"></script>
+
+</body>
+</html>
